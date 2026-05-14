@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Daniel Gemta
+# 👋 Hi, I'm Daniel 
 
 🎓 Computer Science and Engineering Graduate | 💻 Full Stack Developer | ⚙️ Odoo ERP Developer
 
